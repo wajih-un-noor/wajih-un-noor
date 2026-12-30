@@ -52,8 +52,8 @@ I am a metallurgy and materials engineer from PIEAS, Islamabad. I make and test 
 
 <ul>
 <li><p align="justify"><strong>High Entropy Alloys for Alkaline Water Splitting</strong> (Final Year Project | Alloy Design and Testing, <a href="https://www.pieas.edu.pk/">PIEAS</a>): Designed and made alloys by vacuum arc melting, characterised them by XRD, FE-SEM and EDX, and tested them in 1 M KOH. Co-Ni-Mo-Fe-Cu reached overpotentials of 152 mV for hydrogen evolution and 297 mV for oxygen evolution at 10 mA cm⁻².</p></li>
-<li><p align="justify"><strong>MXene Composites for EMI Shielding</strong> (Research Project | MXene Synthesis, <a href="https://www.pieas.edu.pk/">PIEAS</a>, 2026): Synthesized Ti₃C₂Tₓ MXene by the MILD method and made MXene/PVA films and MXene/PVDF aerogels.</p></li>
-<li><p align="justify"><strong>Copper Based Surfaces and Quasicrystals</strong> (HEC NRPU Project 16678 | Research Student, <a href="https://www.pieas.edu.pk/">PIEAS</a>, 2025): Assisted a PhD scholar with property analysis of quasicrystals and designed a hydrogen cell for the experiments.</p></li>
+<li><p align="justify"><strong>MXene Composites for EMI Shielding</strong> (Term Project | MXene Synthesis, <a href="https://www.pieas.edu.pk/">PIEAS</a>, 2026): Synthesized Ti₃C₂Tₓ MXene by the MILD method and made MXene/PVA films and MXene/PVDF aerogels. Films reached a conductivity of up to 1.52 × 10⁵ S/m and a shielding effectiveness of 36 dB in the X band at 2.5 µm thickness.</p></li>
+<li><p align="justify"><strong>Copper Based Surfaces and Quasicrystals</strong> (Term Project | Research Student, under HEC NRPU Project 16678, <a href="https://www.pieas.edu.pk/">PIEAS</a>, 2025): Assisted a PhD scholar with property analysis of quasicrystals and designed a hydrogen cell for the experiments.</p></li>
 </ul>
 
 ## Technical Skills
