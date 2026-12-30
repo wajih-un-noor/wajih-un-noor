@@ -24,9 +24,8 @@ I am a metallurgy and materials engineer from PIEAS, Islamabad. I make and test 
 <tr>
 <td width="45%" valign="top"><img src="assets/emi.svg" alt="Workflow from literature data to inverse design" width="100%"></td>
 <td valign="top">
-<h3>Machine Learning for EMI Shielding in MXene Composites</h3>
-<p>Predicting the total shielding effectiveness of MXene composites, and how much of it comes from absorption, using published measurements. Includes a web app for prediction and inverse design.</p>
-<p><em>Code and data will be added soon.</em></p>
+<h3><a href="https://github.com/wajih-un-noor/MXene-EMI-Shielding">Machine Learning for EMI Shielding in MXene Composites</a></h3>
+<p>Predicting the total shielding effectiveness of MXene composites, and how much of it comes from absorption, using published measurements. Includes a web app for prediction and inverse design. A term project in which I was mainly responsible for data mining.</p>
 <p><code>Machine Learning</code> <code>EMI Shielding</code> <code>MXene</code> <code>SHAP</code> <code>Gradio</code></p>
 </td>
 </tr>
