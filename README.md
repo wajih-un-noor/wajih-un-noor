@@ -65,6 +65,10 @@ I am a metallurgy and materials engineer from PIEAS, Islamabad. I make and test 
 | **Electrochemistry** | LSV, Tafel analysis, EIS, cyclic voltammetry, stability testing |
 | **Simulation and machine learning** | DFT, AIMD, molecular dynamics, n2p2, LAMMPS, Python |
 
+## Certifications
+
+Course certificates, awards and internship letters: [Certifications](https://github.com/wajih-un-noor/Certifications)
+
 ## Contact
 
 <p>Islamabad, Pakistan</p>
