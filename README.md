@@ -24,10 +24,10 @@ I am a metallurgy and materials engineer from PIEAS, Islamabad. I make and test 
 <tr>
 <td width="45%" valign="top"><img src="assets/emi.svg" alt="Workflow from literature data to inverse design" width="100%"></td>
 <td valign="top">
-<h3>Machine Learning for EMI Shielding Composites</h3>
-<p>Predicting the electromagnetic shielding of polymer composites with graphene fillers from published measurements.</p>
+<h3>Machine Learning for EMI Shielding in MXene Composites</h3>
+<p>Predicting the total shielding effectiveness of MXene composites, and how much of it comes from absorption, using published measurements. Includes a web app for prediction and inverse design.</p>
 <p><em>Code and data will be added soon.</em></p>
-<p><code>Machine Learning</code> <code>EMI Shielding</code> <code>Polymer Composites</code></p>
+<p><code>Machine Learning</code> <code>EMI Shielding</code> <code>MXene</code> <code>SHAP</code> <code>Gradio</code></p>
 </td>
 </tr>
 <tr>
